@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Ahmad Luthfi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sand-bg: #F5F2ED;
+            --espresso-text: #2D2926;
+            --teal-accent: #077A7D;
+            --ocean-dark: #06202B;
+        }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: var(--sand-bg); 
+            color: var(--espresso-text);
+        }
+        .bg-teal { background-color: var(--teal-accent); }
+        .text-teal { color: var(--teal-accent); }
+        .border-teal { border-color: var(--teal-accent); }
+        
+        .bg-ocean { background-color: var(--ocean-dark); }
+        .text-ocean { color: var(--ocean-dark); }
+        .border-ocean { border-color: var(--ocean-dark); }
+        
+        /* Modal Animation */
+        .modal-overlay {
+            transition: opacity 0.3s ease;
+        }
+        .modal-content {
+            transform: translateY(20px);
+            transition: transform 0.3s ease;
+        }
+        .modal-active .modal-content {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="selection:bg-teal/20">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#F5F2ED]/80 backdrop-blur-md border-b border-stone-200">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="font-bold tracking-tighter text-xl flex items-center gap-2">
+                Portofolio
+            </div>
+            <div class="hidden md:flex items-center gap-10 text-sm font-semibold opacity-70">
+                <a href="#home" class="hover:text-teal transition-colors">Beranda</a>
+                <a href="#work" class="hover:text-teal transition-colors">Proyek</a>
+                <a href="#contact" class="hover:text-teal transition-colors">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-12 px-6">
+        <div class="max-w-4xl mx-auto text-center md:text-left flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <h2 class="text-teal font-bold tracking-widest uppercase text-xs mb-4">Fullstack Developer</h2>
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter leading-tight mb-8">
+                    Membangun sistem digital yang <span class="text-teal/60 italic">efisien.</span>
+                </h1>
+                <p class="text-lg opacity-70 leading-relaxed mb-4 max-w-xl">
+                    Saya membantu bisnis menyederhanakan proses yang kompleks melalui pembuatan aplikasi web yang rapi, mudah digunakan, dan sistem backend yang handal.
+                </p>
+
+                <div class="mb-6">
+                    <span class="text-[10px] font-black uppercase tracking-[0.2em] text-stone-400 block mb-3">Teknologi Utama</span>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-2 max-w-xl">
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-html5-plain text-orange-600 text-sm"></i> HTML</span>
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-css3-plain text-blue-600 text-sm"></i> CSS</span>
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-javascript-plain text-yellow-500 rounded-sm text-sm"></i> JavaScript</span>
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-react-original text-cyan-500 text-sm"></i> React</span>
+                        
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-nextjs-plain text-stone-900 text-sm"></i> Next.js</span>
+                        
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-php-plain text-indigo-600 text-sm"></i> PHP</span>
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-laravel-original text-red-600 text-sm"></i> Laravel</span>
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-bootstrap-plain text-purple-600 text-sm"></i> Bootstrap</span>
+                        
+                        <span class="bg-stone-200/60 px-3 py-1.5 rounded-xl text-xs font-semibold tracking-tight inline-flex items-center gap-1.5"><i class="devicon-tailwindcss-plain text-cyan-500 text-sm"></i> Tailwind</span>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#work" class="bg-teal text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-teal/20 hover:bg-teal/90 transition-all">Lihat Proyek Saya</a>
+                    <a href="#contact" class="border border-stone-300 px-8 py-4 rounded-full font-bold hover:bg-stone-100 transition-all">Hubungi Saya</a>
+                </div>
+            </div>
+            <!-- Frame foto menggunakan warna aksen sorotan #06202B -->
+            <div class="w-48 h-48 md:w-64 md:h-64 rounded-[3rem] overflow-hidden rotate-3 hover:rotate-0 transition-transform duration-500 shadow-2xl border-8 border-white bg-ocean">
+                <img src="img/profile.jpeg" alt="Foto Profil" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Project List (Latar belakang disamakan menjadi #F5F2ED dengan garis pembatas halus) -->
+    <section id="work" class="py-24 px-6 border-t border-stone-200">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-20">
+                <h3 class="text-3xl font-bold tracking-tight mb-4 text-center md:text-left">Proyek Saya</h3>
+                <p class="opacity-60 text-center md:text-left">Fokus pada solusi yang mempermudah operasional dan pengalaman pengguna.</p>
+            </div>
+
+            <div class="space-y-32">
+                <!-- Project 1: Simasrim Ecosystem -->
+                <div class="flex flex-col md:flex-row gap-12 items-center group cursor-pointer" onclick="openModal('simasrim')">
+                    <div class="w-full md:w-1/2 overflow-hidden rounded-[2rem] bg-stone-200 aspect-video shadow-sm group-hover:shadow-xl transition-all duration-500">
+                        <img src="img/simasrim_1.png" alt="Simasrim Ecosystem" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <span class="text-[10px] font-black uppercase tracking-[0.2em] text-teal mb-4 block">Ecosystem & API Central</span>
+                        <h4 class="text-3xl font-bold mb-4 group-hover:text-teal transition-colors">Ekosistem Simasrim</h4>
+                        <p class="opacity-70 leading-relaxed mb-6">
+                            Satu kesatuan sistem pengiriman dan pembayaran yang didukung oleh API terpusat. Memisahkan bagian data dan tampilan membuat pengembangan fitur jadi jauh lebih cepat.
+                        </p>
+                        <button class="text-sm font-bold flex items-center gap-2 border-b-2 border-teal pb-1">Pelajari Selengkapnya →</button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Sikemas -->
+                <div class="flex flex-col md:flex-row-reverse gap-12 items-center group cursor-pointer" onclick="openModal('sikemas')">
+                    <div class="w-full md:w-1/2 overflow-hidden rounded-[2rem] bg-stone-200 aspect-video shadow-sm group-hover:shadow-xl transition-all duration-500">
+                        <img src="img/sikemas_1.png" alt="Sikemas Fulfillment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <span class="text-[10px] font-black uppercase tracking-[0.2em] text-teal mb-4 block">Warehouse Management</span>
+                        <h4 class="text-3xl font-bold mb-4 group-hover:text-teal transition-colors">Sikemas Fulfillment</h4>
+                        <p class="opacity-70 leading-relaxed mb-6">
+                            Mempermudah pemantauan stok barang dan status pengiriman secara real-time. Sistem ini meminimalisir kesalahan data yang sering terjadi pada pencatatan manual.
+                        </p>
+                        <button class="text-sm font-bold flex items-center gap-2 border-b-2 border-teal pb-1">Pelajari Selengkapnya →</button>
+                    </div>
+                </div>
+
+                <!-- Project 3: SIKANDA -->
+                <div class="flex flex-col md:flex-row gap-12 items-center group cursor-pointer" onclick="openModal('sikanda')">
+                    <div class="w-full md:w-1/2 overflow-hidden rounded-[2rem] bg-stone-200 aspect-video shadow-sm group-hover:shadow-xl transition-all duration-500">
+                        <img src="img/sikanda_1.png" alt="SIKANDA Sukabumi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <span class="text-[10px] font-black uppercase tracking-[0.2em] text-teal mb-4 block">Regional Craft CMS</span>
+                        <h4 class="text-3xl font-bold mb-4 group-hover:text-teal transition-colors">SIKANDA Sukabumi</h4>
+                        <p class="opacity-70 leading-relaxed mb-6">
+                            Platform promosi kerajinan daerah dengan halaman admin yang sangat simpel. Dibuat agar pengelola dapat memperbarui konten dengan mudah tanpa perlu bantuan teknis.
+                        </p>
+                        <button class="text-sm font-bold flex items-center gap-2 border-b-2 border-teal pb-1">Pelajari Selengkapnya →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="pt-32 pb-40 px-6 border-t border-stone-200">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-10 tracking-tighter">Mari membuat sistem Anda <br><span class="text-teal/60 italic">lebih efisien bersama.</span></h2>
+            <div class="flex flex-wrap justify-center gap-8 font-bold opacity-60 uppercase text-xs tracking-widest">
+                <a href="mailto:cyber1luthfi@email.com" class="hover:text-teal transition-colors">Email</a>
+                <a href="https://www.linkedin.com/in/ahmdl7" class="hover:text-teal transition-colors">LinkedIn</a>
+                <a href="https://github.com/ahmdl7" class="hover:text-teal transition-colors">GitHub</a>
+                <a href="https://wa.me/6285750609736" class="hover:text-teal transition-colors">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL SYSTEM -->
+    <div id="projectModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 md:p-8">
+        <!-- Overlay menggunakan warna aksen sorotan #06202B dengan transparansi -->
+        <div class="absolute inset-0 bg-[#06202B]/60 backdrop-blur-sm" onclick="closeModal()"></div>
+        <div class="bg-[#F5F2ED] w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-[2.5rem] shadow-2xl relative modal-content border border-stone-200">
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-6 right-6 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg z-10 hover:scale-110 transition-transform font-bold text-[#06202B]">✕</button>
+            
+            <div id="modalBody" class="p-8 md:p-16">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
