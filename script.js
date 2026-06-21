@@ -25,6 +25,24 @@ const projectData = {
         impact: "Digitalisasi ratusan produk UMKM lokal dengan pengelolaan yang mandiri oleh tim pengrajin.",
         tech: ["Laravel", "PHP", "Bootstrap", "MySQL", "CMS Design"],
         images: ["img/sikanda_1.png", "img/sikanda_2.png", "img/sikanda_3.png"]
+    },
+    compro: {
+        tag: "Selected Corporate Platforms",
+        title: "Company Profile Collection",
+        desc: "Kumpulan platform web profil perusahaan yang dirancang dengan performa tinggi, struktur kode yang bersih, dan UI/UX yang modern.",
+        fullStory: "Fokus utama saya dalam proyek-proyek ini adalah kecepatan akses (performa), tampilan yang responsif di HP/Tablet, serta struktur kode yang ramah SEO agar bisnis klien mudah ditemukan di Google. Beberapa di antaranya juga dilengkapi dengan halaman admin sederhana untuk memudahkan klien memperbarui informasi bisnis mereka sendiri.",
+        impact: "Meningkatkan kredibilitas digital perusahaan klien di mata audiens mereka dan mempermudah proses pembaruan informasi bisnis secara mandiri.",
+        tech: ["HTML", "CSS", "Bootstrap", "PHP", "Javascript"],
+        images: ["img/compro_1.png", "img/compro_2.png", "img/compro_3.png", "img/compro_4.png"]
+    },
+    ExpeditionApi: {
+        tag: "B2B Logistics & API Gateway",
+        title: "Multi-Expedition API Gateway",
+        desc: "Infrastruktur API logistik terpadu untuk menyatukan berbagai ekspedisi ternama ke dalam satu sistem otomatis.",
+        fullStory: "Ini adalah produk API khusus yang dirancang untuk mempermudah operasional pengiriman bagi mitra bisnis (B2B). Sistem ini mengintegrasikan berbagai jasa ekspedisi besar seperti JNE, J&T, SPX, Lion Parcel, J&T Cargo, hingga SAPX ke dalam satu pintu masuk API terpusat. <br><br> Melalui integrasi satu pintu ini, pelanggan B2B tidak perlu lagi menginput data pengiriman secara manual atau membuka banyak aplikasi kurir yang berbeda. Semua proses pemesanan kurir, pengecekan tarif ongkos kirim, hingga pemantauan status resi paket dapat berjalan secara otomatis langsung di dalam sistem internal bisnis mereka sendiri.",
+        impact: "Mengotomatisasi alur kerja logistik pengiriman bagi mitra B2B sehingga proses pengemasan dan pengiriman barang menjadi jauh lebih efisien serta meminimalisir kesalahan input alamat.",
+        tech: ["Laravel", "PHP", "MySQL", "Authentication"],
+        images: ["img/apiEks_1.png", "img/apiEks_2.png", "img/apiEks_3.png"]
     }
 };
 
