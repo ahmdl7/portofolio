@@ -4,7 +4,7 @@ const projectData = {
         title: "Ekosistem Digital Simasrim",
         desc: "Satu kesatuan sistem pengiriman dan pembayaran yang didukung oleh API terpusat.",
         fullStory: "Sistem ini mencakup Landing Page untuk informasi layanan, Super App (AppV2) untuk transaksi pengguna seperti tiket (kereta, Pelni, pesawat) dan PPOB (tagihan, pulsa). <br><br> Dengan menggunakan sistem <strong>API Terpusat</strong> di belakang layar, proses pengembangan fitur baru menjadi jauh lebih cepat dan sistem secara keseluruhan terasa lebih efisien karena beban data terbagi dengan baik.",
-        impact: "Membantu ribuan transaksi harian berjalan lebih lancar dengan pemisahan beban sistem.",
+        impact: "Membantu transaksi harian berjalan lebih lancar dengan pemisahan beban sistem.",
         tech: ["Laravel", "Bootstrap", "PHP", "MySQL", "JQuery", "REST API Central"],
         images: ["img/simasrim_1.png", "img/simasrim_2.png", "img/simasrim_3.png", "img/simasrim_4.gif", "img/simasrim_5.png", "img/simasrim_api.png"]
     },
@@ -13,7 +13,7 @@ const projectData = {
         title: "Sikemas Fulfillment",
         desc: "Mempermudah pemantauan stok barang dan status pengiriman secara real-time.",
         fullStory: "Aplikasi ini dirancang untuk memecahkan masalah pencatatan manual di gudang. Admin dan pengguna kini dapat melihat stok barang yang tersedia secara langsung. <br><br> Efisiensi operasional meningkat karena kesalahan input berkurang drastis, dan transparansi status pengiriman membuat koordinasi antar tim menjadi lebih mudah.",
-        impact: "Mengurangi kesalahan stok manual hingga 90% dan mempercepat proses pengecekan data.",
+        impact: "Mengurangi kesalahan stok manual dan mempercepat proses pengecekan data.",
         tech: ["Laravel", "Bootstrap", "PHP", "MySQL", "JQuery"],
         images: ["img/sikemas_1.png", "img/sikemas_2.png", "img/sikemas_3.png", "img/sikemas_4.png"]
     },
@@ -40,7 +40,7 @@ const projectData = {
         title: "Multi-Expedition API Gateway",
         desc: "Infrastruktur API logistik terpadu untuk menyatukan berbagai ekspedisi ternama ke dalam satu sistem otomatis.",
         fullStory: "Ini adalah produk API khusus yang dirancang untuk mempermudah operasional pengiriman bagi mitra bisnis (B2B). Sistem ini mengintegrasikan berbagai jasa ekspedisi besar seperti JNE, J&T, SPX, Lion Parcel, J&T Cargo, hingga SAPX ke dalam satu pintu masuk API terpusat. <br><br> Melalui integrasi satu pintu ini, pelanggan B2B tidak perlu lagi menginput data pengiriman secara manual atau membuka banyak aplikasi kurir yang berbeda. Semua proses pemesanan kurir, pengecekan tarif ongkos kirim, hingga pemantauan status resi paket dapat berjalan secara otomatis langsung di dalam sistem internal bisnis mereka sendiri.",
-        impact: "Mengotomatisasi alur kerja logistik pengiriman bagi mitra B2B sehingga proses pengemasan dan pengiriman barang menjadi jauh lebih efisien serta meminimalisir kesalahan input alamat.",
+        impact: "Mengotomatisasi alur kerja logistik pengiriman bagi mitra B2B sehingga proses pengemasan dan pengiriman barang menjadi jauh lebih efisien.",
         tech: ["Laravel", "PHP", "MySQL", "Authentication"],
         images: ["img/apiEks_1.png", "img/apiEks_2.png", "img/apiEks_3.png"]
     },
@@ -49,7 +49,7 @@ const projectData = {
         title: "Sistem Integrasi API PPOB",
         desc: "Infrastruktur API terpusat untuk memproses transaksi digital secara instan dan aman.",
         fullStory: "Proyek ini bertujuan untuk membangun jembatan yang solid antara antarmuka aplikasi dan penyedia layanan PPOB (Payment Point Online Bank). Fokus utamanya adalah memastikan setiap transaksi—mulai dari pembelian pulsa, token listrik, hingga pembayaran tagihan bulanan—dapat diproses secara real-time dengan tingkat keamanan yang tinggi.<br><br>Dengan merancang arsitektur REST API yang kokoh dan efisien, sistem ini mampu menangani lonjakan transaksi (high traffic) secara bersamaan tanpa mengorbankan kecepatan respons. Hasilnya, pengguna akhir mendapatkan pengalaman pembayaran yang mulus tanpa hambatan.",
-        impact: "Meningkatkan persentase keberhasilan (success rate) transaksi digital secara drastis dan menekan waktu tunda (latency) sistem saat memproses pembayaran secara massal.",
+        impact: "Memudahkan proses integrasi layanan PPOB ke berbagai sistem atau aplikasi, sehingga pengembangan fitur transaksi digital menjadi lebih cepat dan stabil.",
         tech: ["Laravel", "PHP", "REST API", "MySQL", "JSON"],
         images: ["img/ppob_1.png", "img/ppob_2.png", "img/ppob_3.png"]
     },
