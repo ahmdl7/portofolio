@@ -43,6 +43,24 @@ const projectData = {
         impact: "Mengotomatisasi alur kerja logistik pengiriman bagi mitra B2B sehingga proses pengemasan dan pengiriman barang menjadi jauh lebih efisien serta meminimalisir kesalahan input alamat.",
         tech: ["Laravel", "PHP", "MySQL", "Authentication"],
         images: ["img/apiEks_1.png", "img/apiEks_2.png", "img/apiEks_3.png"]
+    },
+    ppobApi: {
+        tag: "Fintech & API Integration",
+        title: "Sistem Integrasi API PPOB",
+        desc: "Infrastruktur API terpusat untuk memproses transaksi digital secara instan dan aman.",
+        fullStory: "Proyek ini bertujuan untuk membangun jembatan yang solid antara antarmuka aplikasi dan penyedia layanan PPOB (Payment Point Online Bank). Fokus utamanya adalah memastikan setiap transaksi—mulai dari pembelian pulsa, token listrik, hingga pembayaran tagihan bulanan—dapat diproses secara real-time dengan tingkat keamanan yang tinggi.<br><br>Dengan merancang arsitektur REST API yang kokoh dan efisien, sistem ini mampu menangani lonjakan transaksi (high traffic) secara bersamaan tanpa mengorbankan kecepatan respons. Hasilnya, pengguna akhir mendapatkan pengalaman pembayaran yang mulus tanpa hambatan.",
+        impact: "Meningkatkan persentase keberhasilan (success rate) transaksi digital secara drastis dan menekan waktu tunda (latency) sistem saat memproses pembayaran secara massal.",
+        tech: ["Laravel", "PHP", "REST API", "MySQL", "JSON"],
+        images: ["img/ppob_1.png", "img/ppob_2.png", "img/ppob_3.png"]
+    },
+    cekHaji: {
+        tag: "Mobile Application",
+        title: "Cek Porsi Haji & Fitur Islami",
+        desc: "Aplikasi Android untuk memudahkan calon jemaah mengakses informasi keberangkatan dan menunjang ibadah harian.",
+        fullStory: "Aplikasi ini dirancang untuk memudahkan calon jemaah haji di Indonesia dalam mengakses informasi porsi dan perkiraan tahun keberangkatan yang bersumber langsung dari data publik Kementerian Agama RI.<br><br>Dalam pengembangannya, sistem ini dirancang dengan penanganan error yang baik untuk mengedukasi pengguna apabila terjadi gangguan koneksi atau saat data Kemenag sedang tidak dipublikasikan (seperti saat musim haji berlangsung). <br><br>Selain pengecekan porsi, aplikasi ini dikembangkan menjadi asisten ibadah komprehensif yang dilengkapi dengan fitur Jadwal Sholat, Al-Qur'an, kumpulan Hadits, arah Kiblat, hingga perhitungan Zakat.",
+        impact: "Memberikan ketenangan dan kemudahan akses informasi bagi calon jemaah haji, sekaligus menjadi aplikasi utilitas harian yang bermanfaat untuk umat muslim.",
+        tech: ["Flutter", "Dart", "API Integration"],
+        images: ["img/haji_1.jpeg", "img/haji_2.jpeg", "img/haji_3.jpeg", "img/haji_4.jpeg", "img/haji_5.jpeg", "img/haji_6.jpeg"]
     }
 };
 
